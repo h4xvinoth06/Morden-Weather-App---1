@@ -1,0 +1,216 @@
+ <!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Animated Weather App</title>
+
+    <!-- CSS File -->
+
+    <link rel="stylesheet"
+          href="style.css">
+
+    <!-- Font Awesome Icons -->
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <div class="weather-box">
+
+            <h1 class="title">
+                Weather App
+            </h1>
+
+            <div class="theme-switcher">
+                <button id="themeToggle" type="button">Light Mode</button>
+            </div>
+
+            <!-- Search Area -->
+
+            <div class="search-header">
+                Search cities to see the weather update
+            </div>
+
+            <div class="search-box">
+
+                <input type="text"
+                       id="city"
+                       placeholder="Enter city name">
+
+                <button onclick="getWeather()" aria-label="Search city">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                    Search
+                </button>
+
+            </div>
+
+            <div class="loader hidden" id="loader"></div>
+
+            <!-- Weather Information -->
+
+            <div class="weather-info">
+
+                <i class="fa-solid fa-cloud weather-icon"></i>
+
+                <h2 id="cityName">City</h2>
+
+                <h3 id="state">State</h3>
+
+                <h4 id="district">District</h4>
+
+                <h4 id="country">Country</h4>
+
+                <p id="dateTime">Date and Time</p>
+
+                <h1 id="temp">0°C</h1>
+
+                <p id="description">
+                    Weather Description
+                </p>
+
+                <div class="details">
+
+                    <div class="card">
+
+                        <i class="fa-solid fa-water"></i>
+
+                        <h3>Humidity</h3>
+
+                        <p id="humidity">0%</p>
+
+                    </div>
+
+                    <div class="card">
+
+                        <i class="fa-solid fa-wind"></i>
+
+                        <h3>Wind</h3>
+
+                        <p id="wind">0 km/h</p>
+
+                    </div>
+
+                    <div class="card">
+
+                        <i class="fa-solid fa-temperature-half"></i>
+
+                        <h3>Feels Like</h3>
+
+                        <p id="feelsLike">0°C</p>
+
+                    </div>
+
+                    <div class="card">
+
+                        <i class="fa-solid fa-gauge-high"></i>
+
+                        <h3>Pressure</h3>
+
+                        <p id="pressure">0 hPa</p>
+
+                    </div>
+
+                    <div class="card">
+
+                        <i class="fa-solid fa-sunrise"></i>
+
+                        <h3>Sunrise</h3>
+
+                        <p id="sunrise">--:--</p>
+
+                    </div>
+
+                    <div class="card">
+
+                        <i class="fa-solid fa-moon"></i>
+
+                        <h3>Sunset</h3>
+
+                        <p id="sunset">--:--</p>
+
+                    </div>
+
+                </div>
+
+                <div class="forecast-box">
+                    <h3>5-Day Forecast</h3>
+                    <div class="forecast-cards" id="forecastCards">
+                        <div class="forecast-card empty">
+                            Search a city or allow location access to see the forecast.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="extra-info">
+                    <div class="zone-card">
+                        <h3>Timezone</h3>
+                        <p id="timezoneName">UTC</p>
+                        <p id="timezoneDetails">Local time data will appear here.</p>
+                    </div>
+                    <div class="air-card">
+                        <h3>Air Quality</h3>
+                        <p id="airQuality">--</p>
+                        <p id="airDetails">PM2.5 / PM10 / O3</p>
+                    </div>
+                </div>
+
+                <div class="photo-section">
+                    <img id="unsplashImage" src="" alt="Location photo" />
+                </div>
+
+                <div class="translation-section">
+                    <h3>Translated Description</h3>
+                    <p id="translatedDescription">The translated weather description will appear here.</p>
+                </div>
+
+                <div class="news-section">
+                    <h3>Related News</h3>
+                    <ul id="newsList">
+                        <li>Search a city or allow location access to see related news.</li>
+                    </ul>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <footer>
+        Built with OpenWeather API • Modern Weather App
+        <br />
+        Created by Vinodh S
+        <br />
+        College student of Kongunadu Arts and Science College
+        <br />
+        Batch 2024 to 2027
+        <div class="social-links">
+            <a href="https://www.instagram.com/vinoth._06" target="_blank" rel="noreferrer" aria-label="Instagram">
+                <i class="fa-brands fa-instagram"></i>
+            </a>
+            <a href="https://github.com/" target="_blank" rel="noreferrer" aria-label="GitHub">
+                <i class="fa-brands fa-github"></i>
+            </a>
+            <a href="https://www.linkedin.com/" target="_blank" rel="noreferrer" aria-label="LinkedIn">
+                <i class="fa-brands fa-linkedin"></i>
+            </a>
+        </div>
+    </footer>
+
+    <!-- JavaScript File -->
+
+    <script src="script.js"></script>
+
+</body>
+</html>
